@@ -1,0 +1,18 @@
+[
+  {
+    "id": "003d3572-b8e5-4910-ab92-04ec724709f1",
+    "name": "Admin User",
+    "email": "admin@afrovista.uk",
+    "passwordHash": "$2a$10$Nhd57LYKuvTbzqmcyf4WI.sOT41bp5HKz3xu37SQJK.ydgYhqA9qa",
+    "role": "Admin",
+    "createdAt": "2026-04-20T06:56:10.372Z"
+  },
+  {
+    "id": "e17bf616-1048-47ee-89bf-a590412a94e5",
+    "name": "Al Al Islam",
+    "email": "shikderalislam@gmail.com",
+    "passwordHash": "$2a$10$FYmIrVlenyJ2NVCmWxTkOuD3RhxqF9WAWas.qL06eOiQQ.AlX3wT.",
+    "role": "User",
+    "createdAt": "2026-04-20T16:43:21.683Z"
+  }
+]
